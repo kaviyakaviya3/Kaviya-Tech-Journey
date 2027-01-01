@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kaviya, B.E. ECE student and developer.">
+  <title>Kaviya | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation: links jump to the section ids below -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="#home">Kaviya</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#social">Social</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hi, I’m Kaviya. I connect electronics with code.</h1>
+          <p>Electronics and Communication Engineering student at V.S.B. Engineering College, building with Java, Python and the web.</p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn" href="https://github.com/kaviyakaviya3" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
+          </div>
+        </div>
+        <!-- Decorative microchip drawn with CSS -->
+        <div class="chip" aria-hidden="true">
+          <div class="chip-body"><strong>KV</strong><span>ECE 2028</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About me</h2>
+      <p class="lead">I am pursuing a B.E. in Electronics and Communication Engineering. I enjoy programming and web development, and I like applying them to engineering problems.</p>
+    </section>
+
+    <section id="education" class="section container">
+      <h2>Education</h2>
+      <article class="education">
+        <h3>B.E. Electronics and Communication Engineering</h3>
+        <p>V.S.B. Engineering College</p>
+        <p class="year">Graduating in 2028</p>
+      </article>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Technical skills</h2>
+      <ul class="skills">
+        <li>Java</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>My projects</h2>
+      <!-- Each article is one project card. Copy one to add more. -->
+      <div class="projects">
+        <article class="card">
+          <h3>Remote Patient Monitoring</h3>
+          <p>An early warning system for patient health, using simulated data.</p>
+          <p class="tags">Python, Flask, SQLite, Chart.js</p>
+        </article>
+        <article class="card">
+          <h3>Smart Spectrum Analyzer</h3>
+          <p>A platform for predicting wireless interference risk from signal data.</p>
+          <p class="tags">Python, Flask, Random Forest</p>
+        </article>
+        <article class="card">
+          <h3>SmartHire AI</h3>
+          <p>A web app that analyzes resumes and matches them with job descriptions.</p>
+          <p class="tags">React, FastAPI, PostgreSQL</p>
+        </article>
+        <article class="card">
+          <h3>Automatic Street Light</h3>
+          <p>A light that responds to surrounding brightness using an LDR sensor.</p>
+          <p class="tags">Arduino Uno, LDR</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="social" class="section container">
+      <h2>Social links</h2>
+      <a class="btn" href="https://github.com/kaviyakaviya3" target="_blank" rel="noopener noreferrer">GitHub: kaviyakaviya3</a>
+      <!-- Add LinkedIn or other links here, using the same format -->
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact">
+        <h2>Contact me</h2>
+        <p>Have an opportunity or a project idea? Reach me through my GitHub profile.</p>
+        <a class="btn btn-primary" href="https://github.com/kaviyakaviya3" target="_blank" rel="noopener noreferrer">Connect on GitHub</a>
+        <!-- To add email: <a class="btn" href="mailto:your-email">Email me</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2027 Kaviya. Built with HTML and CSS.</p>
+    <a href="#home">Back to top</a>
+  </footer>
+</body>
+</html>
